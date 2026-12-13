@@ -4,9 +4,9 @@ Does a pretrained Atari Seaquest agent use the on-screen oxygen gauge when it ch
 
 ## Demo
 
-https://github.com/user-attachments/assets/14cc3317-741b-406c-9116-0f3bc0e738cd
+![Silent preview](assets/demo-preview.gif)
 
-[Download the 58.8-second MP4](assets/demo.mp4?raw=true) · [Silent preview](assets/demo-preview.gif) · [Report (PDF)](report/Group65-Seaquest.pdf) · [Portable notebook](report/Group65-Seaquest.ipynb)
+[Download the captioned, silent MP4](assets/demo.mp4?raw=true) · [Report (PDF)](report/Seaquest.pdf) · [Portable notebook](report/Seaquest.ipynb)
 
 ## What we found
 
@@ -32,7 +32,7 @@ We used the public [Stable-Baselines3 Seaquest DQN checkpoint](https://huggingfa
 
 ## Reproduce the results
 
-To read all three analyses, open the [PDF report](report/Group65-Seaquest.pdf). To regenerate the tables and figures, open the [notebook](report/Group65-Seaquest.ipynb) in Jupyter with NumPy 2+, Matplotlib, Pillow and IPython, restart the kernel and run all cells. The notebook includes the required observations and model outputs.
+To read all three analyses, open the [PDF report](report/Seaquest.pdf). To regenerate the tables and figures, open the [notebook](report/Seaquest.ipynb) in Jupyter with NumPy 2+, Matplotlib, Pillow and IPython, restart the kernel and run all cells. The notebook includes the required observations and model outputs.
 
 For the six gauge-versus-HUD values above and the twelve additional control comparisons, run the following commands from the repository root. The script resamples the 20 games and checks all 18 point estimates and intervals against the [saved results](results/sticky_published_estimates.csv).
 
@@ -50,7 +50,7 @@ python -m unittest discover -s xai -v
 
 ## Contributors
 
-- **QIAN Yuwei** ([yqia03](https://github.com/yqia03)) developed the original collection, replay and input-isolation pipeline, analyzed the revisited states, cross-checked the follow-up cohort, assembled the final report and produced the animated presentation cut.
-- **JIN Yupeng** ([PP201666](https://github.com/PP201666)) built the explanation benchmark, collected and analyzed the sticky-action cohort, developed the life-loss case comparisons, independently verified results and recorded the original presentation and narration.
+- **Member A** developed the original collection, replay and input-isolation pipeline, analyzed the revisited states, cross-checked the follow-up cohort, assembled the final report and produced the animated presentation cut.
+- **Member B** built the explanation benchmark, collected and analyzed the sticky-action cohort, developed the life-loss case comparisons, independently verified results and recorded the original presentation and narration.
 
-OpenAI Codex assisted Qian’s work on implementation, analysis, report production and presentation animation.
+OpenAI Codex assisted Member A’s work on implementation, analysis, report production and presentation animation.

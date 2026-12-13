@@ -1,5 +1,7 @@
 # Assignments（作业）
 
+[在线阅读脱敏答案](https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/Assignment/Answers/#item8) · [仓库归档](Answers/) · [下载 ZIP](https://github.com/yqia03/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/releases/download/answers-2026a/CS5495-Answers-Public.zip)
+
 从空白 Notebook 开始：先选清楚要解释的输出，再用对照检查归因。截止时间和提交要求以 Canvas 为准。
 
 - **作业训练 1：选择解释目标**：挑两个模型输出。分别写清你要解释的是 logit、概率，还是两个输出的分差。
@@ -10,7 +12,7 @@
 
 [课内案例和我的分析](Bird-Parts/)：用四个数字算一遍二阶差分，再看模型换部件后为什么会改用别的线索。团队分工列在案例页。
 
-[原两分钟演讲](https://yqia03.github.io/bird-parts-xai/) · [原团队作品和复现文件](https://github.com/yqia03/bird-parts-xai)
+[两分钟字幕演示](https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/Assignment/Answers/Assignment2/Bird-Parts.mp4) · [原团队作品和复现文件](Answers/)
 
 ## 独立学习参考：短语归因实验
 

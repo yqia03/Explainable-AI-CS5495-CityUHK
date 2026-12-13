@@ -1,5 +1,7 @@
 # Tutorials（实践）
 
+[在线阅读脱敏答案](https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/Assignment/Answers/#item1) · [仓库归档](../Assignment/Answers/) · [下载 ZIP](https://github.com/yqia03/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/releases/download/answers-2026a/CS5495-Answers-Public.zip)
+
 打开对应讲义和空白 Notebook，先做一题手算练习，再运行代码比较结果。
 
 - [Tutorial 1 · Python 与向量](../chapters/01.html)：做两个向量的点积，用正交方向验证投影残差。
