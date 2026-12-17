@@ -1,0 +1,271 @@
+{
+  "owner": "yqia03",
+  "hub": "CityUHK-MScAI-Coursework",
+  "courses": {
+    "cs5486": {
+      "slug": "Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486",
+      "short": "智能系统",
+      "shortEn": "Systems"
+    },
+    "cs5489": {
+      "slug": "Machine_Learning-learning-notes-and-files-CityUHK-cs5489",
+      "short": "机器学习",
+      "shortEn": "ML"
+    },
+    "cs5494": {
+      "slug": "Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494",
+      "short": "生成式 AI",
+      "shortEn": "GenAI"
+    },
+    "cs5495": {
+      "adapter": "static",
+      "story": true,
+      "pages": [
+        "Assignment/index.html",
+        "Project/index.html",
+        "Tutorials/index.html",
+        "References/index.html",
+        "Lecture/index.html",
+        "Assignment/Answers/index.html",
+        "Assignment/Bird-Parts/index.html",
+        "Project/Seaquest/index.html"
+      ],
+      "zh": "可解释人工智能",
+      "en": "Explainable AI",
+      "short": "可解释 AI",
+      "shortEn": "XAI",
+      "intro": "从可以手算的例子入手，理解特征归因、可视化和反事实解释。用真实研究检验解释方法的适用边界。",
+      "kind": "团队研究 · Seaquest DQN",
+      "kindEn": "Team research",
+      "feature": "智能体会看氧气表吗？",
+      "featureEn": "Does the agent look at the oxygen gauge?",
+      "target": "Project/Seaquest/index.html",
+      "materials": "Lecture/index.html",
+      "refs": "References/index.html",
+      "unit": "讲",
+      "slug": "Explainable_AI-learning-notes-and-files-CityUHK-cs5495",
+      "zhTopics": "特征归因、遮挡分析、深度强化学习",
+      "zhCaption": "团队研究了 Seaquest 智能体。在三种氧气水平下，将黑块遮挡改为模糊处理后，氧气表与对照区域的影响大小关系均发生反转。",
+      "enTopics": "Feature attribution, occlusion, deep reinforcement learning",
+      "enCaption": "In a team study of a Seaquest agent, replacing a black mask with blur reversed the comparison between the oxygen gauge and a control region across all three oxygen levels.",
+      "lessons": [
+        {
+          "no": "01",
+          "url": "chapters/01.html",
+          "title": "机器学习与可解释 AI",
+          "en": "Machine Learning and Explainable AI",
+          "summary": "解释为谁服务？先学模型、输入、预测与 Python 基础。",
+          "material": "References/index.html#lecture-01"
+        },
+        {
+          "no": "02",
+          "url": "chapters/02.html",
+          "title": "可解释线性模型",
+          "en": "Interpretable Linear Models",
+          "summary": "从回归系数到分类概率，区分参数和局部贡献。",
+          "material": "References/index.html#lecture-02"
+        },
+        {
+          "no": "03",
+          "url": "chapters/03.html",
+          "title": "非线性模型与局部解释",
+          "en": "Nonlinear Models, LIME and SHAP",
+          "summary": "在线性近似与 Shapley 分配之间选择。",
+          "material": "References/index.html#lecture-03"
+        },
+        {
+          "no": "04",
+          "url": "chapters/04.html",
+          "title": "全局解释与原型",
+          "en": "Global Explanations and Prototypes",
+          "summary": "区分整体响应、置换影响与代理模型。",
+          "material": "References/index.html#lecture-04"
+        },
+        {
+          "no": "05",
+          "url": "chapters/05.html",
+          "title": "卷积与特征可视化",
+          "en": "Convolution and Feature Visualization",
+          "summary": "学会在 CNN 上追踪一个激活或识别概念对齐。",
+          "material": "References/index.html#lecture-05"
+        },
+        {
+          "no": "06",
+          "url": "chapters/06.html",
+          "title": "显著图与反事实",
+          "en": "CNN Saliency and Counterfactuals",
+          "summary": "分辨目标、参照、局部导数和训练数据影响。",
+          "material": "References/index.html#lecture-06"
+        },
+        {
+          "no": "07",
+          "url": "chapters/07.html",
+          "title": "Transformer 与 CLIP 的解释",
+          "en": "Transformer and CLIP Explanations",
+          "summary": "从注意力权重走向词元归因、忠实性与图文匹配。",
+          "material": "References/index.html#lecture-07"
+        },
+        {
+          "no": "08",
+          "url": "chapters/08.html",
+          "title": "检测与扩散的解释",
+          "en": "Detection and Diffusion Explanations",
+          "summary": "指定检测实例，或沿生成轨迹追踪文字和图像的对应。",
+          "material": "References/index.html#lecture-08"
+        },
+        {
+          "no": "09",
+          "url": "chapters/09.html",
+          "title": "移除、近似与研究基础",
+          "en": "Removal, Approximation and Foundations",
+          "summary": "将方法设计分成可检验的目标、邻域与评价。",
+          "material": "References/index.html#lecture-09"
+        },
+        {
+          "no": "10",
+          "url": "chapters/10.html",
+          "title": "语言模型的形式基础",
+          "en": "Formal Foundations of Language Models",
+          "summary": "从一个字符串判断题出发，理解注意力能读到什么、怎样检验模型内部的计算，以及何时需要栈。",
+          "material": "References/index.html#lecture-10"
+        }
+      ],
+      "original": "Project/Seaquest/",
+      "work": "Assignment/index.html",
+      "review": null,
+      "groups": {
+        "work": [
+          [
+            "作业与实验",
+            "Assignment/index.html",
+            "任务说明与题目"
+          ],
+          [
+            "Bird Parts XAI",
+            "Assignment/Bird-Parts/index.html",
+            "方法、结果与复现"
+          ],
+          [
+            "文本归因实验",
+            "Assignment/index.html#text-attribution-lab",
+            "Text attribution"
+          ],
+          [
+            "Seaquest DQN",
+            "Project/Seaquest/index.html",
+            "团队研究 · 视频、报告与代码"
+          ],
+          [
+            "课程项目",
+            "Project/index.html",
+            "项目与资料"
+          ],
+          [
+            "实操与练习",
+            "Tutorials/index.html",
+            "Tutorials"
+          ]
+        ],
+        "materials": [
+          [
+            "各讲课件",
+            "Lecture/index.html#downloads",
+            "公开资料与来源"
+          ],
+          [
+            "作业答案归档",
+            "Assignment/Answers/index.html",
+            "全文查找、筛选与下载"
+          ],
+          [
+            "实践资料",
+            "Tutorials/index.html#downloads",
+            "Notebook 与练习"
+          ]
+        ]
+      },
+      "guides": {
+        "Assignment": [
+          {
+            "label": "Assignment 1",
+            "title": "影评评分预测",
+            "summary": "查看预测实验的 Notebook 和报告。",
+            "target": "Assignment/Answers/index.html#item8",
+            "status": "已脱敏 · 学生解答"
+          },
+          {
+            "label": "Assignment 2",
+            "title": "Bird Parts XAI",
+            "summary": "交换鸟翼和尾巴的位置，观察评分和原型证据如何变化。",
+            "target": "#bird-parts",
+            "status": "团队作品 · 个人分析与分工"
+          },
+          {
+            "label": "Practice",
+            "title": "短语归因实验",
+            "summary": "对照遮挡一个词和遮挡整个短语后的模型输出。",
+            "target": "#text-attribution-lab",
+            "status": "独立练习 · 合成数据"
+          }
+        ],
+        "Project": [
+          {
+            "label": "Group research",
+            "title": "Seaquest DQN XAI",
+            "summary": "比较黑色遮挡和模糊替换对动作分数的影响。",
+            "target": "Project/Seaquest/index.html",
+            "status": "团队研究 · 演示与分工"
+          },
+          {
+            "label": "Materials",
+            "title": "项目资料",
+            "summary": "查看已有的项目资料和下载说明。",
+            "target": "#downloads",
+            "status": "公开材料"
+          }
+        ]
+      },
+      "indexPages": [
+        "Assignment/index.html",
+        "Project/index.html",
+        "Tutorials/index.html",
+        "Lecture/index.html",
+        "Project/Seaquest/index.html",
+        "Assignment/Bird-Parts/index.html"
+      ],
+      "library": [
+        [
+          "分讲课件",
+          "Lecture/index.html#downloads"
+        ],
+        [
+          "实践资料",
+          "Tutorials/index.html#downloads"
+        ],
+        [
+          "答案归档",
+          "Assignment/Answers/index.html"
+        ]
+      ],
+      "workTabs": [
+        [
+          "作业列表",
+          "Assignment/index.html"
+        ],
+        [
+          "课程项目",
+          "Project/index.html"
+        ],
+        [
+          "实操与练习",
+          "Tutorials/index.html"
+        ]
+      ]
+    },
+    "cs6480": {
+      "slug": "AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes",
+      "short": "多智能体",
+      "shortEn": "Multiagent AI"
+    }
+  }
+}

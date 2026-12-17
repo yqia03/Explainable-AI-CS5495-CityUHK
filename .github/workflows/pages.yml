@@ -23,6 +23,8 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/site"
           cp -R index.html chapters assets Lecture Assignment Project Tutorials References "$RUNNER_TEMP/site/"
+          mkdir -p "$RUNNER_TEMP/site/visual"
+          cp visual/index.html "$RUNNER_TEMP/site/visual/index.html"
           touch "$RUNNER_TEMP/site/.nojekyll"
       - uses: actions/upload-pages-artifact@v3
         with:

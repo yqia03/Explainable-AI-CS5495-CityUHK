@@ -18,3 +18,9 @@
 讲次覆盖 Canvas Modules 列出的 Lecture 1–10，实践导航覆盖 Tutorial 1–7。第 10 讲是最后列出的讲课模块，笔记按 101 页讲义的 PDF 页序标注，并链接论文以便核对模型假设与实验结果。[Lecture 10 Resources（Canvas，需登录）](https://canvas.cityu.edu.hk/courses/70602/pages/lecture-10-resources?module_item_id=661024)
 
 这里发布非官方原创学习笔记。获准转载的课件与空白练习按分类提供；模型、数据包、原始提交和成绩不公开。[来源说明](THIRD_PARTY_NOTICES.md)
+
+## 学习平台与维护
+
+[课程总览](https://yqia03.github.io/CityUHK-MScAI-Coursework/zh.html) · [共享模板仓库](https://github.com/yqia03/CityUHK-MScAI-Coursework)
+
+保留原教学正文、项目归属与答案归档的独立检索。更新界面后在 `Assignment/Answers/` 运行 `shasum -a 256 -c SHA256SUMS.txt`，确认归档完整。公共模板与课程元数据的同步方法见总览仓库的 `platform/README.md`。

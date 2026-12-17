@@ -1,0 +1,25 @@
+/* The answer archive retains its own published index and local filters. */
+.answer-archive header div,.answer-archive nav,.answer-archive .files,.answer-archive footer {display:flex;gap:10px 16px;align-items:center;flex-wrap:wrap}
+.answer-archive header div {justify-content:space-between;font:600 13px var(--font-mono);margin-bottom:18px}
+.answer-archive nav {margin:20px 0 10px}
+.answer-archive input {width:100%;border:1px solid var(--rule-strong);background:var(--surface);border-radius:8px;font-size:16px;padding:12px}
+.answer-archive nav button {padding:8px 15px;border:1px solid var(--line);border-radius:6px;min-height:42px;font-size:14px}
+.answer-archive button[aria-pressed=true] {color:var(--on-accent);background:var(--accent)}
+.answer-archive article {display:grid;grid-template-columns:1fr auto;gap:8px 18px;border-top:1px solid var(--line);padding:18px 0;align-items:center}
+.study .answer-archive article :is(p,h3) {margin:0}
+.answer-archive article p,.answer-archive .files {font-size:15px}
+.answer-archive aside {grid-column:1/-1;font-size:14px;max-height:18rem;overflow:auto}
+.answer-archive aside a {display:block;margin-bottom:8px}
+.answer-archive footer {border-top:1px solid var(--line);font-size:14px}
+.answer-archive footer p {width:100%}
+.bird-nav {display:flex;flex-wrap:wrap;gap:12px}
+.bird-formula {overflow:auto;padding:10px;background:var(--panel)}
+.result-table table {min-width:430px}
+#references details {margin:.75rem 0}
+#references summary {padding:6px}
+.prose video {width:100%}
+@media(max-width:720px){
+  .answer-archive article {grid-template-columns:1fr}
+  .answer-archive nav {gap:6px}
+  .answer-archive nav button {padding:7px 10px}
+}
