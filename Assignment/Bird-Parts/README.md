@@ -1,6 +1,6 @@
 # Bird Parts XAI（个人分析）
 
-[课程版案例页](https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/Assignment/Bird-Parts/) · [两分钟字幕演示](../Answers/Assignment2/Bird-Parts.mp4) · [交互分析代码](../Answers/Assignment2/notebooks/06_03_final_analysis.ipynb)
+[课程版案例页](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/Assignment/Bird-Parts/) · [两分钟字幕演示](../Answers/Assignment2/Bird-Parts.mp4) · [交互分析代码](../Answers/Assignment2/notebooks/06_03_final_analysis.ipynb)
 
 这项团队作业比较部件互换前后同一鸟种的目标分数。海鸥案例的总分从 19.41 升到 23.97，但头–翼交互和一个主要原型的贡献都下降。总分与单个解释项不一定同向。
 

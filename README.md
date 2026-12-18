@@ -1,26 +1,53 @@
-# CS5495 · Explainable AI（可解释人工智能）
+# CS5495 · Explainable AI
 
-**[作业答案在线阅读](https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/Assignment/Answers/)** · [仓库归档](Assignment/Answers/) · [下载脱敏 ZIP](https://github.com/yqia03/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/releases/download/answers-2026a/CS5495-Answers-Public.zip)
+**可解释人工智能**　·　City University of Hong Kong　·　MSc Artificial Intelligence
 
-7 份 Tutorial、两次大作业和课程项目共 16 项材料。视频使用静音字幕版，小组成员以代号表示。
+**[Read online · 在线学习](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/)**　·　[Starter labs · 空白练习](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/Tutorials/index.html#downloads)　·　[Anonymized examples · 脱敏参考](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/Assignment/Answers/)
 
-[在线阅读初学者教材](https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/) · [CityUHK Canvas（需登录）](https://canvas.cityu.edu.hk/courses/70602)
+Learn to test explanations in ten chapters. Start with a blank notebook, choose a model output, then compare your reasoning with a worked example.
 
-- [Lecture](Lecture/)：第 1–10 讲索引。[第 10 讲《语言模型的形式基础》](https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/chapters/10.html) 从字符串识别讲到机制可解释性与栈注意力。
-- [Assignment](Assignment/)：作业导航、课程空白模板、独立学习参考和脱敏学生解答。
-- [Project](Project/)：课程项目说明与独立公开作品，不镜像私有项目。
-- [Tutorials](Tutorials/)：按主题索引的自拟实践和空白 Notebook。
-- [References](References/)：按讲次查课件、页码、Notebook 和论文。
-- `chapters/`：带离线目录与全文搜索的 HTML 教材。
+十讲教材覆盖归因、原型和语言模型解释。先在空白 Notebook 中确定解释目标，再用对照实验检查结论。
 
-**公开作品参考**：[Bird Parts XAI](Assignment/Bird-Parts/)（[两分钟字幕演示](https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/Assignment/Answers/Assignment2/Bird-Parts.mp4)） · [Seaquest DQN XAI](Project/Seaquest/)（[项目与团队分工网页](https://yqia03.github.io/Explainable_AI-learning-notes-and-files-CityUHK-cs5495/Project/Seaquest/)）。两项均为团队作品，匿名分工见作品页。
+[Download examples · 脱敏 ZIP](https://github.com/yqia03/Explainable-AI-CS5495-CityUHK/releases/download/answers-2026a/CS5495-Answers-Public.zip) · [Bird Parts](Assignment/Bird-Parts/) · [Seaquest](Project/Seaquest/)
 
-讲次覆盖 Canvas Modules 列出的 Lecture 1–10，实践导航覆盖 Tutorial 1–7。第 10 讲是最后列出的讲课模块，笔记按 101 页讲义的 PDF 页序标注，并链接论文以便核对模型假设与实验结果。[Lecture 10 Resources（Canvas，需登录）](https://canvas.cityu.edu.hk/courses/70602/pages/lecture-10-resources?module_item_id=661024)
+## Find a resource · 快速查找
 
-这里发布非官方原创学习笔记。获准转载的课件与空白练习按分类提供；模型、数据包、原始提交和成绩不公开。[来源说明](THIRD_PARTY_NOTICES.md)
+| Folder · 目录 | Contents · 内容 |
+| --- | --- |
+| [Lecture · 讲次与课件](Lecture/) | Ten chapters and slides · 十讲教材与课件 |
+| [Tutorials · 练习与实验](Tutorials/) | Seven starter notebooks · 七份空白模板 |
+| [Assignment · 作业与题面](Assignment/) | Two assignments and public archive · 两次作业与脱敏归档 |
+| [Project · 项目与案例](Project/) | Seaquest team study · 团队项目 |
+| [Review · 复习与自测](Review/) | Practice questions by topic · 分主题自测 |
+| [References · 资料与出处](References/) | Page references and papers · 页码与论文 |
 
-## 学习平台与维护
+## Lectures · 逐讲阅读
 
-[课程总览](https://yqia03.github.io/CityUHK-MScAI-Coursework/zh.html) · [共享模板仓库](https://github.com/yqia03/CityUHK-MScAI-Coursework)
+| No. | Online notes · 在线笔记 | Files · 资料 |
+| --- | --- | --- |
+| 01 | [Machine Learning and Explainable AI · 机器学习与可解释 AI](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/01.html) | [Open · 打开](Lecture/01/) |
+| 02 | [Interpretable Linear Models · 可解释线性模型](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/02.html) | [Open · 打开](Lecture/02/) |
+| 03 | [Nonlinear Models, LIME and SHAP · 非线性模型与局部解释](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/03.html) | [Open · 打开](Lecture/03/) |
+| 04 | [Global Explanations and Prototypes · 全局解释与原型](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/04.html) | [Open · 打开](Lecture/04/) |
+| 05 | [Convolution and Feature Visualization · 卷积与特征可视化](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/05.html) | [Open · 打开](Lecture/05/) |
+| 06 | [CNN Saliency and Counterfactuals · 显著图与反事实](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/06.html) | [Open · 打开](Lecture/06/) |
+| 07 | [Transformer and CLIP Explanations · Transformer 与 CLIP 的解释](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/07.html) | [Open · 打开](Lecture/07/) |
+| 08 | [Detection and Diffusion Explanations · 检测与扩散的解释](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/08.html) | [Open · 打开](Lecture/08/) |
+| 09 | [Removal, Approximation and Foundations · 移除、近似与研究基础](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/09.html) | [Open · 打开](Lecture/09/) |
+| 10 | [Formal Foundations of Language Models · 语言模型的形式基础](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/chapters/10.html) | [Open · 打开](Lecture/10/) |
 
-保留原教学正文、项目归属与答案归档的独立检索。更新界面后在 `Assignment/Answers/` 运行 `shasum -a 256 -c SHA256SUMS.txt`，确认归档完整。公共模板与课程元数据的同步方法见总览仓库的 `platform/README.md`。
+## Practice · 互动与离线使用
+
+[Test an occlusion baseline · 比较遮挡基线](https://yqia03.github.io/Explainable-AI-CS5495-CityUHK/visual/index.html)　·　[Download repository · 下载仓库 ZIP](https://github.com/yqia03/Explainable-AI-CS5495-CityUHK/archive/refs/heads/main.zip)
+
+Open `index.html` after extracting the repository. The handbook and the 16-item anonymized archive have separate search tools.
+
+解压后打开根目录 `index.html`。手册与 16 项脱敏归档各有独立检索，可先从空白模板练习。
+
+## Sources · 资料说明
+
+Unofficial study notes by a fellow student. Follow current Canvas instructions and complete your own work. Original materials retain their authors’ terms.
+
+个人学习笔记，供同学查阅。课程要求以当期 Canvas 为准，请独立完成作业。原始材料的权利归相应作者。
+
+[Credits · 来源与许可](THIRD_PARTY_NOTICES.md) · [Maintenance · 维护说明](References/maintenance.md) · [MScAI portfolio · 作品集](https://yqia03.github.io/CityUHK-MScAI-Coursework/)

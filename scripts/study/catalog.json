@@ -3,17 +3,17 @@
   "hub": "CityUHK-MScAI-Coursework",
   "courses": {
     "cs5486": {
-      "slug": "Intelligent_Systems-learning-notes-and-files-CityUHK-cs5486",
+      "slug": "Intelligent-Systems-CS5486-CityUHK",
       "short": "智能系统",
       "shortEn": "Systems"
     },
     "cs5489": {
-      "slug": "Machine_Learning-learning-notes-and-files-CityUHK-cs5489",
+      "slug": "Machine-Learning-CS5489-CityUHK",
       "short": "机器学习",
       "shortEn": "ML"
     },
     "cs5494": {
-      "slug": "Topics-in-Generative-AI-learning-notes-and-files-CityUHK-cs5494",
+      "slug": "Topics-in-Generative-AI-CS5494-CityUHK",
       "short": "生成式 AI",
       "shortEn": "GenAI"
     },
@@ -43,7 +43,7 @@
       "materials": "Lecture/index.html",
       "refs": "References/index.html",
       "unit": "讲",
-      "slug": "Explainable_AI-learning-notes-and-files-CityUHK-cs5495",
+      "slug": "Explainable-AI-CS5495-CityUHK",
       "zhTopics": "特征归因、遮挡分析、深度强化学习",
       "zhCaption": "团队研究了 Seaquest 智能体。在三种氧气水平下，将黑块遮挡改为模糊处理后，氧气表与对照区域的影响大小关系均发生反转。",
       "enTopics": "Feature attribution, occlusion, deep reinforcement learning",
@@ -263,7 +263,7 @@
       ]
     },
     "cs6480": {
-      "slug": "AI-Oracles-for-Multiagent-Eco-Systems-cs6480-learning-notes",
+      "slug": "AI-Oracles-for-Multiagent-Economic-Systems-CS6480-CityUHK",
       "short": "多智能体",
       "shortEn": "Multiagent AI"
     }
